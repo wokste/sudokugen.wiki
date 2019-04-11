@@ -27,3 +27,12 @@ A: Run it in a terminal. You see output more easily there.
 Q: Do you have a coding standard?
 
 A: Not really. Limit number of libraries, use modern c++, run unittests, etc.
+
+Q: How do I add files in my project?
+
+A:
+
+1. Save files in your IDE, if it is open.
+2. Add files in your filesystem. They will be 0kb in size.
+3. Run premake again.
+4. Your IDE should trigger a refresh. If he doesn't understand it, restart your IDE.
