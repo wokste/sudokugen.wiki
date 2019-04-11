@@ -1,6 +1,6 @@
 Hi potential developer. If you follow the following steps, you should be able to build the project.
 
-# nessesary programs:
+# Necessary programs
 - [git](https://git-scm.com/). This tool helps sharing code between developers.
 - [Visual Studio](https://visualstudio.microsoft.com/downloads/). This is the development environment and the visual studio 2017 - community edition, works fine. It should be possible to use different compilers as well, but at the current moment, this is untested. Let me know if you encounter any problems and/or you are successful.
 - [Premake5](https://premake.github.io/download.html#v5). This tool generates projects, which will help should you decide to use a different compiler. I try to keep up to date with changes in premake, so use the latest version.
