@@ -4,7 +4,7 @@ A bug is a bug. Please verify it is a problem on head and please check whether t
 
 # techniques
 
-A technique is a trick that a sudoku solver (human or computer) uses to solve a sudoku. [http://www.sudokuwiki.org] has a large variety of techniques explained. As certain techniques are both rare and difficult to gerealize to more types of sudoku's I may want to limit the amount of resources for such techniques. Do not add a technique to the issue tracker unless you have either talked to me or want to implement it yourself. In fact, just talk to me first.
+A technique is a trick that a sudoku solver (human or computer) uses to solve a sudoku. [this](http://www.sudokuwiki.org) has a large variety of techniques explained. As certain techniques are both rare and difficult to gerealize to more types of sudoku's I may want to limit the amount of resources for such techniques. Do not add a technique to the issue tracker unless you have either talked to me or want to implement it yourself. In fact, just talk to me first.
 
 Recursion as a technique is a possibility but at the moment SudokuGen does not use it. This is because it is an unnatural way of solving sudoku's and we need to be able to estimate how difficult a sudoku is.
 
