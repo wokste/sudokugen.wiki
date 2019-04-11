@@ -21,13 +21,9 @@ In the solution are three projects.
 # FAQ:
 
 Q: Premake doesn't generate a project. What can I do?
+
 A: Run it in a terminal. You see output more easily there.
 
-Q: Why does tests not build?
-A: Is catch downloaded?
-
 Q: Do you have a coding standard?
-A: Use modern c++.
 
-Q: Why visual studio 2017?
-A: Premake only supports 2019 in nightly builds yet. If that is changed, I will switch. After all, I prefer modern c++.
+A: Not really. Limit number of libraries, use modern c++, run unittests, etc.
