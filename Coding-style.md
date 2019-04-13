@@ -2,7 +2,7 @@
 
 * Never use raw pointers for owned data. Use a data member, unique_ptr or shared_ptr for owned stuff (in that order of preference).
   * All shared pointers should have a documented reason why a unique_ptr isn't good enough.
-* Use references when it can't be null or raw pointers when it can be zero.
+* Use references when it can't be null or raw pointers when it can be null.
 * Document any lifetime assumptions beyond the default.
   * Function Arguments: Pointee will stay valid until end of function.
   * Constructor Arguments: Pointee will stay valid until destruction of class.
