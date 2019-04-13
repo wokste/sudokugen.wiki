@@ -6,7 +6,7 @@
 * Document any lifetime assumptions beyond the default.
   * Function Arguments: Pointee will stay valid until end of function.
   * Constructor Arguments: Pointee will stay valid until destruction of class.
-  * Arguments of type std::function<> have no default and should always have documentation about their lifetime. There is just too much chance of mixing [=] with [&] that we should not do it.
+  * Note that std::function<> callbacks are not the default (unless it is a blocking call).
 
 # Const and multithreading
 
