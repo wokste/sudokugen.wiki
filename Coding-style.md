@@ -6,7 +6,7 @@
 * Document any lifetime assumptions beyond the default.
   * Function Arguments: Pointee will stay valid until end of function.
   * Constructor Arguments: Pointee will stay valid until destruction of class.
-  * Note that std::function<> callbacks are not the default (unless it is a blocking call).
+  * Note that std::function<> is actually a pointer and callbacks do not follow the default (unless it is a blocking call).
 
 # Const and multithreading
 
