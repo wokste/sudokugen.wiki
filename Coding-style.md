@@ -20,12 +20,11 @@
 * All globals should have atomic operations or be thread-local. Atomic operations does not mean it has to be an std::atomic but rather that it is data-race free.
 * No global may depend on the state of another global.
 
-# unittests
+# Unit tests
 
 * All techniques should have a unittest.
   * Include some values that aren't changed.
   * You don't have to include puzzle contradictions.
-* Unittests should test reasonable cases.
 * Codepaths beyond reasonable preconditions and/or invariants do not have to be tested.
   * Preconditions should be documented and checked with an assert.
 
@@ -39,7 +38,7 @@
 
 # Features
 
-Don't use a c++ feature just because you can.
+Don't use a c++ feature just because you can. This risks using a feature beyond what it was meant for.
 
 * Lamba's should be short. If this is impossible, use a function.
 * Auto's are not ok when initializing variables. E.g. "auto i = 3;" should instead be "int i = 3;"
