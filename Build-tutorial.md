@@ -24,10 +24,6 @@ Q: Premake doesn't generate a project. What can I do?
 
 A: Run it in a terminal. You see output more easily there.
 
-Q: Do you have a coding standard?
-
-A: Not really. Limit number of libraries, use modern c++, run unittests, etc.
-
 Q: How do I add files in my project?
 
 A:
